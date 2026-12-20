@@ -1,5 +1,3 @@
-import os
-
 
 # Раздел II. Задание 1. Расчёт суммы заказа со скидкой.
 def final_price(amount: int) -> int:
